@@ -1,0 +1,23 @@
+{
+  "extracted_at": "2026-06-29T20:40:05.114747",
+  "sources": [
+    "<inline text>"
+  ],
+  "defanged": false,
+  "summary": {
+    "ipv4": 1,
+    "md5": 1,
+    "cve": 1
+  },
+  "iocs": {
+    "ipv4": [
+      "45.33.32.156"
+    ],
+    "md5": [
+      "44d88612fea8a8f36de82e1278abb02f"
+    ],
+    "cve": [
+      "CVE-2024-1234"
+    ]
+  }
+}
